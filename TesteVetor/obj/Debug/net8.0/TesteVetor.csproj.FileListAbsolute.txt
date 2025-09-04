@@ -1,0 +1,14 @@
+C:\Sistemas\TesteVetor\TesteVetor\bin\Debug\net8.0\TesteVetor.exe
+C:\Sistemas\TesteVetor\TesteVetor\bin\Debug\net8.0\TesteVetor.deps.json
+C:\Sistemas\TesteVetor\TesteVetor\bin\Debug\net8.0\TesteVetor.runtimeconfig.json
+C:\Sistemas\TesteVetor\TesteVetor\bin\Debug\net8.0\TesteVetor.dll
+C:\Sistemas\TesteVetor\TesteVetor\bin\Debug\net8.0\TesteVetor.pdb
+C:\Sistemas\TesteVetor\TesteVetor\obj\Debug\net8.0\TesteVetor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Sistemas\TesteVetor\TesteVetor\obj\Debug\net8.0\TesteVetor.AssemblyInfoInputs.cache
+C:\Sistemas\TesteVetor\TesteVetor\obj\Debug\net8.0\TesteVetor.AssemblyInfo.cs
+C:\Sistemas\TesteVetor\TesteVetor\obj\Debug\net8.0\TesteVetor.csproj.CoreCompileInputs.cache
+C:\Sistemas\TesteVetor\TesteVetor\obj\Debug\net8.0\TesteVetor.dll
+C:\Sistemas\TesteVetor\TesteVetor\obj\Debug\net8.0\refint\TesteVetor.dll
+C:\Sistemas\TesteVetor\TesteVetor\obj\Debug\net8.0\TesteVetor.pdb
+C:\Sistemas\TesteVetor\TesteVetor\obj\Debug\net8.0\TesteVetor.genruntimeconfig.cache
+C:\Sistemas\TesteVetor\TesteVetor\obj\Debug\net8.0\ref\TesteVetor.dll
